@@ -68,7 +68,7 @@ SAP ABAP Developer | B.Sc. IT Graduate
 ### 2. OO ALV Report
 ![ALV Report](Screenshots/ALV%20report.png)
 
-### 3.Hotswspot Functionality
+### 3.Hotspot Functionality
 ![Hotspot Functinality](Screenshots/Hotspot%20functionality.png) 
 
 ### 4. Email Output
