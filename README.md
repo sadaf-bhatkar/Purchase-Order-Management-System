@@ -60,3 +60,19 @@ The application provides users with multiple options to manage and review Purcha
 
 ## Author
 SAP ABAP Developer | B.Sc. IT Graduate
+
+## Project Screenshots
+### 1. Purchase Order Selection Screen
+![Selection Screen](Screenshots/Selection screen.png)
+
+### 2. OO ALV Report
+![ALV Report](Screenshots/ALV report.png)
+
+### 3. Smart Form Preview
+![Smart Form Preview](Screenshots/SmartForm Preview.png)
+
+### 4. Email Output
+![Email Output](Screenshots/Excel attachement.png)
+
+### 5. Hotswspot Functionality
+![Hotspot Functinality](Screenshots/Hotspot functionality.png)
