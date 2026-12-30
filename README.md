@@ -69,7 +69,7 @@ SAP ABAP Developer | B.Sc. IT Graduate
 ![ALV Report](Screenshots/ALV%20report.png)
 
 ### 3. Smart Form Preview
-![Smart Form Preview](Screenshots/SmartForm%20Preview.png)
+![Smart Form Preview](Screenshots/SmartForm%20preview.png)
 
 ### 4. Email Output
 ![Email Output](Screenshots/Excel%20attachement.png)
