@@ -63,16 +63,16 @@ SAP ABAP Developer | B.Sc. IT Graduate
 
 ## Project Screenshots
 ### 1. Purchase Order Selection Screen
-![Selection Screen](Screenshots/Selection screen.png)
+![Selection Screen](Screenshots/Selection%20screen.png)
 
 ### 2. OO ALV Report
-![ALV Report](Screenshots/ALV report.png)
+![ALV Report](Screenshots/ALV%20report.png)
 
 ### 3. Smart Form Preview
-![Smart Form Preview](Screenshots/SmartForm Preview.png)
+![Smart Form Preview](Screenshots/SmartForm%20Preview.png)
 
 ### 4. Email Output
-![Email Output](Screenshots/Excel attachement.png)
+![Email Output](Screenshots/Excel%20attachement.png)
 
 ### 5. Hotswspot Functionality
-![Hotspot Functinality](Screenshots/Hotspot functionality.png)
+![Hotspot Functinality](Screenshots/Hotspot%20functionality.png)
